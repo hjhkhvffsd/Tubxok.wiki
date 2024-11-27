@@ -1,5 +1,5 @@
 Introduction
-Tubxok est une plateforme de partage de vidéos permettant aux utilisateurs de regarder, partager et interagir avec des vidéos de manière simple et accessible. Cependant, il est possible de rencontrer des problèmes même sans avoir un compte ou être connecté. Ces problèmes peuvent toucher la lecture de vidéos, l'accès au contenu, ou d'autres fonctionnalités du site. Ce guide vous aidera à comprendre ces problèmes et à les résoudre rapidement afin que vous puissiez profiter pleinement de votre expérience sur Tubxok.
+Tubxok est une plateforme de partage de vidéos permettant aux utilisateurs de regarder, partager et interagir avec des vidéos de manière simple et accessible. Cependant, il est possible de rencontrer des problèmes. Ces problèmes peuvent toucher la lecture de vidéos, l'accès au contenu, ou d'autres fonctionnalités du site. Ce guide vous aidera à comprendre ces problèmes et à les résoudre rapidement afin que vous puissiez profiter pleinement de votre expérience sur Tubxok.
 
 1. Problèmes de Lecture de Vidéos
 1.1. La Vidéo Ne Se Charge Pas
