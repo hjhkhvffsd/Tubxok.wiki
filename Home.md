@@ -1,5 +1,7 @@
 Wiki d'Aide de Tubxok
-Introduction
+
+Introduction : 
+
 Bienvenue sur le Wiki d'Aide de Tubxok ! Ce guide est conçu pour vous accompagner tout au long de votre expérience sur notre plateforme. Que vous soyez un créateur de contenu ou simplement un spectateur, vous trouverez ici toutes les informations nécessaires pour naviguer facilement sur le site, gérer votre compte, et tirer le meilleur parti des fonctionnalités offertes par Tubxok.
 
 Qu'est-ce que Tubxok ?
